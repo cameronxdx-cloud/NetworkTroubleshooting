@@ -1,0 +1,2 @@
+Fast.com
+speedtest.net
