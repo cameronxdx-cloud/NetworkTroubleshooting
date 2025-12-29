@@ -69,16 +69,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cheetsheet.md",
+                "file": "Bandwidth Testing/Iperf.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cheetsheet"
+              "title": "Iperf"
+            }
+          },
+          {
+            "id": "c7f86756cb55cf22",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.8.9"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.8.9"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -217,6 +229,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -226,10 +239,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f0fd01b615081291",
+  "active": "c7f86756cb55cf22",
   "lastOpenFiles": [
-    "Network Scans/Nmap.md",
     "Cheetsheet.md",
+    "Network Scans/Nmap.md",
     "Network Scans/attachments/Pasted image 20250228122936.png",
     "Network Scans/attachments/Pasted image 20250228122839.png",
     "Network Scans/attachments",
